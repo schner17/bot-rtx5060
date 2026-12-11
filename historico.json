@@ -901,6 +901,14 @@
       "cupom": "ZAFADINHO10",
       "produto": "Placa de Vídeo Palit Infinity 2 OC NVIDIA GeForce RTX 5060, 8GB, GDDR7 - NE75060V19P1-GB2051L",
       "url": "https://www.kabum.com.br/produto/1080040/placa-de-video-palit-infinity-2-oc-geforce-rtx-5060-8gb-gddr7-ne75060v19p1-gb2051l"
+    },
+    {
+      "quando": "2026-12-11T14:04-03:00",
+      "preco": 3499.99,
+      "preco_com_cupom": 3149.99,
+      "cupom": "ZAFADINHO10",
+      "produto": "Placa de Vídeo Gainward Ghost RTX 5060 NVIDIA GeForce, 8GB GDDR7, 128-bit - NE75060019P1-GB2063B",
+      "url": "https://www.kabum.com.br/produto/1053809/placa-de-video-gainward-ghost-nvidia-geforce-rtx-5060-8gb-gddr7-128-bit-ne75060019p1-gb2063b"
     }
   ]
 }
