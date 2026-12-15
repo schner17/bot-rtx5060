@@ -950,6 +950,14 @@
       "cupom": "PRESENTE",
       "produto": "Placa de Vídeo ASUS Dual NVIDIA GeForce RTX 5060 EVO OC Edition, 8GB GDDR7, 128-bits, Dual Fan, DLSS 4, Preto- DUAL-RTX5",
       "url": "https://www.kabum.com.br/produto/1076356/placa-de-video-asus-dual-evo-nvidia-geforce-rtx-5060-8gb-gddr7-dual-rtx5060-o8g-evo"
+    },
+    {
+      "quando": "2026-12-15T12:50-03:00",
+      "preco": 3799.99,
+      "preco_com_cupom": 3419.99,
+      "cupom": "ZAFADINHO10",
+      "produto": "Placa de Video Inno3D RTX 5060 Twin X2 NVIDIA Geforce, 8GB, 128bits, 2497MHz, FP4 e DLSS 4, Ray Tracing - N50602-08D7-19",
+      "url": "https://www.kabum.com.br/produto/777056/placa-de-video-inno3d-rtx-5060-twin-x2-nvidia-geforce-8gb-128bits-2497mhz-fp4-e-dlss-4-ray-tracing-n50602-08d7-195071n"
     }
   ]
 }
