@@ -13,7 +13,8 @@
     "ZAFADINHO13",
     "ZAFABLACK13",
     "PRESENTE",
-    "KORUJAO"
+    "KORUJAO",
+    "KORUJAO12"
   ],
   "leituras": [
     {
@@ -1229,6 +1230,14 @@
       "preco": 3699.99,
       "preco_com_cupom": 3329.99,
       "cupom": "ZAFADINHO10",
+      "produto": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - Z",
+      "url": "https://www.kabum.com.br/produto/1078272/placa-de-video-nvidia-zotac-rtx-5060-8gb-twin-edge-oc-gddr7-128bits-zotac-zt-b50600h-10a"
+    },
+    {
+      "quando": "2026-12-23T18:41-03:00",
+      "preco": 3699.99,
+      "preco_com_cupom": 3255.99,
+      "cupom": "KORUJAO12",
       "produto": "Placa de Vídeo Zotac Gaming RTX 5060 Twin Edge OC NVIDIA GeForce, 8GB GDDR7, 128-bits, Dual Fan, Ray Tracing, DLSS 4 - Z",
       "url": "https://www.kabum.com.br/produto/1078272/placa-de-video-nvidia-zotac-rtx-5060-8gb-twin-edge-oc-gddr7-128bits-zotac-zt-b50600h-10a"
     }
